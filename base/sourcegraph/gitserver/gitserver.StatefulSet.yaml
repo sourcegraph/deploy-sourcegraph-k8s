@@ -40,7 +40,7 @@ spec:
               value: http://$(OTEL_AGENT_HOST):4317
             - name: DEPLOY_TYPE
               value: kustomize
-          image: us-docker.pkg.dev/sourcegraph-images/internal/gitserver:8.3.0@sha256:50bf0ff47a47776883c4461bd3830c0e4f42489417858f39a59af4ca9a26329f
+          image: index.docker.io/sourcegraph/gitserver:8.3.0@sha256:50bf0ff47a47776883c4461bd3830c0e4f42489417858f39a59af4ca9a26329f
           terminationMessagePolicy: FallbackToLogsOnError
           # Temporary: when migrating from repo names to repo IDs on disk,
           # gitserver can take a little while to start up. To avoid killing the

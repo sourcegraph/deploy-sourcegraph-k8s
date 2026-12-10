@@ -29,7 +29,7 @@ spec:
           env:
             - name: DEPLOY_TYPE
               value: kustomize
-          image: us-docker.pkg.dev/sourcegraph-images/internal/blobstore:8.3.0@sha256:7d8b5d558865f0d81c6ad44a911ef3b60ddc036c2ed411f3d840edfc49f15385
+          image: index.docker.io/sourcegraph/blobstore:8.3.0@sha256:7d8b5d558865f0d81c6ad44a911ef3b60ddc036c2ed411f3d840edfc49f15385
           livenessProbe:
             httpGet:
               path: /
