@@ -32,7 +32,7 @@ spec:
           env:
             - name: DEPLOY_TYPE
               value: kustomize
-          image: us-docker.pkg.dev/sourcegraph-images/internal/migrator:8.3.0@sha256:153c6e735cfff5c3d8c01724725ee303f5e567fdb70bf683ffa4709f0a6b14e7
+          image: index.docker.io/sourcegraph/migrator:8.3.0@sha256:153c6e735cfff5c3d8c01724725ee303f5e567fdb70bf683ffa4709f0a6b14e7
           args: ["up"]
           resources:
             limits:
@@ -51,7 +51,7 @@ spec:
                 name: sourcegraph-frontend-env
       containers:
         - name: frontend
-          image: us-docker.pkg.dev/sourcegraph-images/internal/frontend:8.3.0@sha256:88f362bfa0cdadb6819d5619295a31172a4e12a6615aa83eec3688176498313b
+          image: index.docker.io/sourcegraph/frontend:8.3.0@sha256:88f362bfa0cdadb6819d5619295a31172a4e12a6615aa83eec3688176498313b
           args:
             - serve
           envFrom:

@@ -26,7 +26,7 @@ spec:
     spec:
       initContainers:
         - name: correct-data-dir-permissions
-          image: us-docker.pkg.dev/sourcegraph-images/internal/postgresql-16-codeinsights:8.3.0@sha256:35c749a5ff74309566da9af452486d5ccfc379824a923d11661a868fc08eb968
+          image: index.docker.io/sourcegraph/postgresql-16-codeinsights:8.3.0@sha256:35c749a5ff74309566da9af452486d5ccfc379824a923d11661a868fc08eb968
           command: ["sh", "-c", "if [ -d /var/lib/postgresql/data/pgdata ]; then chmod 750 /var/lib/postgresql/data/pgdata; fi"]
           volumeMounts:
             - mountPath: /var/lib/postgresql/data/
@@ -45,7 +45,7 @@ spec:
             runAsUser: 70
       containers:
         - name: codeinsights
-          image: us-docker.pkg.dev/sourcegraph-images/internal/postgresql-16-codeinsights:8.3.0@sha256:35c749a5ff74309566da9af452486d5ccfc379824a923d11661a868fc08eb968
+          image: index.docker.io/sourcegraph/postgresql-16-codeinsights:8.3.0@sha256:35c749a5ff74309566da9af452486d5ccfc379824a923d11661a868fc08eb968
           env:
             - name: POSTGRES_DB
               value: postgres
@@ -82,7 +82,7 @@ spec:
               value: postgres://postgres:@localhost:5432/?sslmode=disable
             - name: PG_EXPORTER_EXTEND_QUERY_PATH
               value: /config/code_insights_queries.yaml
-          image: us-docker.pkg.dev/sourcegraph-images/internal/postgres_exporter:8.3.0@sha256:471c71b4f188fee6828bd8cc74fd5f4d205dd3bc729a1b40f72b1782b0447168
+          image: index.docker.io/sourcegraph/postgres_exporter:8.3.0@sha256:471c71b4f188fee6828bd8cc74fd5f4d205dd3bc729a1b40f72b1782b0447168
           terminationMessagePolicy: FallbackToLogsOnError
           name: pgsql-exporter
           ports:

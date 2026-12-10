@@ -27,7 +27,7 @@ spec:
     spec:
       initContainers:
         - name: correct-data-dir-permissions
-          image: us-docker.pkg.dev/sourcegraph-images/internal/postgresql-16:8.3.0@sha256:110ec4685ca15af1b7f4690b9ee041c52fe686accf2566444ad2cd354c998a5a
+          image: index.docker.io/sourcegraph/postgresql-16:8.3.0@sha256:110ec4685ca15af1b7f4690b9ee041c52fe686accf2566444ad2cd354c998a5a
           command: ["sh", "-c", "if [ -d /data/pgdata-12 ]; then chmod 750 /data/pgdata-12; fi"]
           volumeMounts:
             - mountPath: /data
@@ -46,7 +46,7 @@ spec:
               memory: "50Mi"
       containers:
         - name: pgsql
-          image: us-docker.pkg.dev/sourcegraph-images/internal/postgresql-16:8.3.0@sha256:110ec4685ca15af1b7f4690b9ee041c52fe686accf2566444ad2cd354c998a5a
+          image: index.docker.io/sourcegraph/postgresql-16:8.3.0@sha256:110ec4685ca15af1b7f4690b9ee041c52fe686accf2566444ad2cd354c998a5a
           terminationMessagePolicy: FallbackToLogsOnError
           readinessProbe:
             exec:
@@ -90,7 +90,7 @@ spec:
               value: postgres://sg:@localhost:5432/?sslmode=disable
             - name: PG_EXPORTER_EXTEND_QUERY_PATH
               value: /config/queries.yaml
-          image: us-docker.pkg.dev/sourcegraph-images/internal/postgres_exporter:8.3.0@sha256:471c71b4f188fee6828bd8cc74fd5f4d205dd3bc729a1b40f72b1782b0447168
+          image: index.docker.io/sourcegraph/postgres_exporter:8.3.0@sha256:471c71b4f188fee6828bd8cc74fd5f4d205dd3bc729a1b40f72b1782b0447168
           terminationMessagePolicy: FallbackToLogsOnError
           name: pgsql-exporter
           ports:

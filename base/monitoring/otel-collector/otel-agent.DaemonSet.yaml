@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
         - name: otel-agent
-          image: us-docker.pkg.dev/sourcegraph-images/internal/opentelemetry-collector:8.3.0@sha256:37f22f1b4d14e61b251c589052015c36534e32692d009297df69cf3d079394a3
+          image: index.docker.io/sourcegraph/opentelemetry-collector:8.3.0@sha256:37f22f1b4d14e61b251c589052015c36534e32692d009297df69cf3d079394a3
           command:
             - "/bin/otelcol-sourcegraph"
             - "--config=/etc/otel-agent/config.yaml"
