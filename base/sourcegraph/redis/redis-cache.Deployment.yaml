@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
         - name: redis-cache
-          image: index.docker.io/sourcegraph/redis-cache:8.1.2687@sha256:41035baa91623dff4275a5d496eb916c46bee260301d9991bbd1914c09c217f8
+          image: us-docker.pkg.dev/sourcegraph-images/internal/redis-cache:8.3.0@sha256:4677c914624e73466ee6c5bb6517667490d103724a72e92281977824b8c70a4d
           terminationMessagePolicy: FallbackToLogsOnError
           livenessProbe:
             initialDelaySeconds: 30
@@ -70,7 +70,7 @@ spec:
             - mountPath: /redis-data
               name: redis-data
         - name: redis-exporter
-          image: index.docker.io/sourcegraph/redis_exporter:8.1.2687@sha256:898666a0c7fc28b6b90f1f01893cb35668a97dbcc4f18056ca5f8d2ac89b2292
+          image: us-docker.pkg.dev/sourcegraph-images/internal/redis_exporter:8.3.0@sha256:05e7fb3a095c002b380404b896d31b42bcaaab9c5cd9a31f073cb4f3cc92b683
           terminationMessagePolicy: FallbackToLogsOnError
           ports:
             - containerPort: 9121
