@@ -40,6 +40,8 @@ spec:
           ports:
             - containerPort: 9000
               name: blobstore
+            - containerPort: 6060
+              name: http-debug
           readinessProbe:
             httpGet:
               path: /
