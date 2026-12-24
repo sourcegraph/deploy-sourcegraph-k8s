@@ -29,7 +29,7 @@ spec:
       serviceAccountName: executor
       containers:
         - name: executor
-          image: index.docker.io/sourcegraph/executor-kubernetes:8.1.2687@sha256:59168747fea24f4636c581d1731c06e80d9e0de9c396cb925959c7450c4ab514
+          image: us-docker.pkg.dev/sourcegraph-images/internal/executor-kubernetes:8.3.2510@sha256:6eeb0c49943f9a9bf6b0abf0d0960f0210fdcdcf38696a56ebe69adb58d92a65
           imagePullPolicy: Always
           livenessProbe:
             exec:
