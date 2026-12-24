@@ -28,7 +28,7 @@ spec:
     spec:
       containers:
         - name: executor
-          image: us-docker.pkg.dev/sourcegraph-images/internal/executor:8.3.2510@sha256:004ece280209631aa8e1534e0809371ca23ce2b159810cb98c37795ee5fb2572
+          image: index.docker.io/sourcegraph/executor:8.3.2510@sha256:004ece280209631aa8e1534e0809371ca23ce2b159810cb98c37795ee5fb2572
           imagePullPolicy: Always
           livenessProbe:
             exec:
@@ -62,7 +62,7 @@ spec:
             - mountPath: /scratch
               name: executor-scratch
         - name: dind
-          image: us-docker.pkg.dev/sourcegraph-images/internal/dind:8.3.2510@sha256:8575d89c1f5268a236e5bf429571673eace1c7ad8d3aa399d712f93576f9e5f6
+          image: index.docker.io/sourcegraph/dind:8.3.2510@sha256:8575d89c1f5268a236e5bf429571673eace1c7ad8d3aa399d712f93576f9e5f6
           imagePullPolicy: Always
           securityContext:
             privileged: true
