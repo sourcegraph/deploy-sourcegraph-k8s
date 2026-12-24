@@ -15,7 +15,7 @@ spec:
           env:
             - name: DEPLOY_TYPE
               value: kustomize
-          image: index.docker.io/sourcegraph/migrator:8.1.2687@sha256:c5bf0f81f3b07f7769f694525bef0a2d547a554f99113115a33b0925a16ef5ea
+          image: us-docker.pkg.dev/sourcegraph-images/internal/migrator:8.3.2510@sha256:43229438d6d619b36e95873080aa87f2b3b52591c8bfc49e9ff56ff26f56850a
           args: ["up"]
           envFrom:
             - configMapRef:
