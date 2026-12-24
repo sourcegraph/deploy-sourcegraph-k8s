@@ -42,7 +42,7 @@ spec:
                   fieldPath: metadata.name
             - name: DEPLOY_TYPE
               value: kustomize
-          image: index.docker.io/sourcegraph/syntactic-code-intel-worker:8.1.2687@sha256:702609626636fd06c204a8a7e18941eb13df096784cea732d1c036069866cc40
+          image: index.docker.io/sourcegraph/syntactic-code-intel-worker:8.3.2510@sha256:db9079c8b8b4050f7421a70d6bcab56c1fa33e7687e18992916a183fa4ac2840
           terminationMessagePath: FallbackToLogsOnError
           livenessProbe:
             httpGet:
