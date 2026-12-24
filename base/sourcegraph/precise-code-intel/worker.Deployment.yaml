@@ -51,7 +51,7 @@ spec:
               value: http://$(OTEL_AGENT_HOST):4317
             - name: DEPLOY_TYPE
               value: kustomize
-          image: index.docker.io/sourcegraph/precise-code-intel-worker:8.1.2687@sha256:560ef1edc769959af11f24d220b0dbd5c5c798be1d635e6e4fe06ff560b7835c
+          image: index.docker.io/sourcegraph/precise-code-intel-worker:8.3.2510@sha256:484383bc0ff8bc3ce406cec2b3ae6a8a43b253de44a150f3664aef636b24c08f
           terminationMessagePolicy: FallbackToLogsOnError
           livenessProbe:
             httpGet:
