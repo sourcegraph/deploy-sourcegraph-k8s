@@ -51,7 +51,7 @@ spec:
               value: http://$(OTEL_AGENT_HOST):4317
             - name: DEPLOY_TYPE
               value: kustomize
-          image: us-docker.pkg.dev/sourcegraph-images/internal/searcher:8.3.2510@sha256:de33533b85c499362f125a514cb286ca2d4036c9650d9211f752825e68d016c8
+          image: index.docker.io/sourcegraph/searcher:8.3.2510@sha256:de33533b85c499362f125a514cb286ca2d4036c9650d9211f752825e68d016c8
           terminationMessagePolicy: FallbackToLogsOnError
           ports:
             - containerPort: 3181

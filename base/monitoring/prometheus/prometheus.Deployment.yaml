@@ -25,7 +25,7 @@ spec:
     spec:
       containers:
         - name: prometheus
-          image: us-docker.pkg.dev/sourcegraph-images/internal/prometheus:8.3.2510@sha256:d8a855e049f97a8d573ea87f724e92d3cd0fb09256c3142c5427ab6bd96371c7
+          image: index.docker.io/sourcegraph/prometheus:8.3.2510@sha256:d8a855e049f97a8d573ea87f724e92d3cd0fb09256c3142c5427ab6bd96371c7
           terminationMessagePolicy: FallbackToLogsOnError
           env:
             - name: SG_NAMESPACE

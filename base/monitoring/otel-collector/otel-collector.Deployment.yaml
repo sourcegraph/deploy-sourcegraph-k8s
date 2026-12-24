@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
         - name: otel-collector
-          image: us-docker.pkg.dev/sourcegraph-images/internal/opentelemetry-collector:8.3.2510@sha256:1238476f98708853852740a538a15907952af29f9f52411a5b81b25f3a28ed35
+          image: index.docker.io/sourcegraph/opentelemetry-collector:8.3.2510@sha256:1238476f98708853852740a538a15907952af29f9f52411a5b81b25f3a28ed35
           command:
             - "/bin/otelcol-sourcegraph"
             # To use a custom configuration, edit otel-collector.ConfigMap.yaml

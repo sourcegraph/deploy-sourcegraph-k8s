@@ -24,7 +24,7 @@ spec:
     spec:
       containers:
         - name: node-exporter
-          image: us-docker.pkg.dev/sourcegraph-images/internal/node-exporter:8.3.2510@sha256:23cb64c1434d045d13ad14e191d12bbda9ef5837c4a8205bfd2bf35996abb122
+          image: index.docker.io/sourcegraph/node-exporter:8.3.2510@sha256:23cb64c1434d045d13ad14e191d12bbda9ef5837c4a8205bfd2bf35996abb122
           imagePullPolicy: IfNotPresent
           resources:
             limits:

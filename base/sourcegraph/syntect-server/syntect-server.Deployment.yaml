@@ -35,7 +35,7 @@ spec:
             allowPrivilegeEscalation: false
             runAsGroup: 101
             runAsUser: 100
-          image: us-docker.pkg.dev/sourcegraph-images/internal/syntax-highlighter:8.3.2510@sha256:41fe76855c9c4b535ae1d9189124acead2acbc609caf0f285c95843e28f59c5c
+          image: index.docker.io/sourcegraph/syntax-highlighter:8.3.2510@sha256:41fe76855c9c4b535ae1d9189124acead2acbc609caf0f285c95843e28f59c5c
           terminationMessagePolicy: FallbackToLogsOnError
           livenessProbe:
             httpGet:
