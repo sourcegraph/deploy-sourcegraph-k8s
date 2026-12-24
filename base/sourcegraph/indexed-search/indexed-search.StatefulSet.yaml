@@ -35,7 +35,7 @@ spec:
               value: "false"
             - name: DEPLOY_TYPE
               value: kustomize
-          image: index.docker.io/sourcegraph/indexed-searcher:8.1.2687@sha256:4f9b1d38da5f6168ee91ed5e2d9c42f851148b12e1a71ee5040f566b6d663837
+          image: us-docker.pkg.dev/sourcegraph-images/internal/indexed-searcher:8.3.2510@sha256:1b176a057d9ec0566ec0cfcf9aa21ddc5ab45732e639da9833a1bc2fe890a2f5
           terminationMessagePolicy: FallbackToLogsOnError
           ports:
             - containerPort: 6070
@@ -76,7 +76,7 @@ spec:
               value: "false"
             - name: DEPLOY_TYPE
               value: kustomize
-          image: index.docker.io/sourcegraph/search-indexer:8.1.2687@sha256:1a53fc78048963cf2badc8e8b43fc606d62a2323d36bd631eb01e33910dd22cd
+          image: us-docker.pkg.dev/sourcegraph-images/internal/search-indexer:8.3.2510@sha256:ecb0adaf6e3e7b98d4f72474cb560baa27540c5a4d2cece9d835c57a14a7027f
           terminationMessagePolicy: FallbackToLogsOnError
           ports:
             - containerPort: 6072
