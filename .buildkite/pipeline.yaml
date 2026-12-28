@@ -11,6 +11,10 @@ steps:
     command: .buildkite/verify-rbac-labels.sh
     agents: { queue: standard }
 
+  - label: ":k8s: :docker:"
+    command: .buildkite/verify-docker-host.sh
+    agents: { queue: standard }
+
   - label: ":git: :sleuth_or_spy:"
     command: .buildkite/verify-release/verify-release.sh
     agents: { queue: standard }

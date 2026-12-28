@@ -71,16 +71,27 @@ spec:
             - '--tls=false'
             - '--mtu=1200'
             - '--registry-mirror=http://private-docker-registry:5000'
-            - '--host=tcp://0.0.0.0:2375'
+            # The Docker API has no authentication (TLS is off), so it must only listen on
+            # loopback. The executor container shares this pod's network namespace and reaches
+            # it on localhost. Job containers and other pods must not reach it: anything that
+            # can is root in this privileged container.
+            - '--host=tcp://127.0.0.1:2375'
+          # The kubelet cannot reach a loopback-only port, so the probes run inside the container.
           livenessProbe:
-            tcpSocket:
-              port: 2375
+            exec:
+              command:
+                - wget
+                - -qO-
+                - http://127.0.0.1:2375/_ping
             initialDelaySeconds: 5
             periodSeconds: 5
             failureThreshold: 5
           readinessProbe:
-            tcpSocket:
-              port: 2375
+            exec:
+              command:
+                - wget
+                - -qO-
+                - http://127.0.0.1:2375/_ping
             initialDelaySeconds: 10
             periodSeconds: 5
             failureThreshold: 5
